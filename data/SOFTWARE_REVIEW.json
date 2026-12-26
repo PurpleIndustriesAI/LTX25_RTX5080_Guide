@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "checkedUtcDate": "2026-12-26",
+  "status": "source_review_only",
+  "components": [
+    {
+      "name": "PyTorch",
+      "source": "torch",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Official current selector; Blackwell compatible CUDA 13.0 recommended by current Comfy docs. Actual driver/wheel unverified."
+    },
+    {
+      "name": "ComfyUI",
+      "source": "comfy_requirements",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Need exact LTX-2.5 compatible build."
+    },
+    {
+      "name": "ComfyUI-GGUF",
+      "source": "comfy_gguf",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Custom node source and dependencies not audited or installed."
+    },
+    {
+      "name": "ComfyUI-LTXVideo",
+      "source": "comfy_ltx_nodes",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Optional node path; review exact dependency graph and license."
+    },
+    {
+      "name": "Unsloth Studio Video",
+      "source": "unsloth_req",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Pinned GGUF pointer is not a Studio package version."
+    },
+    {
+      "name": "LTX-2 Python inference/trainer",
+      "source": "ltx_code",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Source license Apache-2.0, exact build pending."
+    },
+    {
+      "name": "LTX-2.5-Diffusers",
+      "source": "diffusers",
+      "version": null,
+      "commit": null,
+      "package_sha256": null,
+      "notes": "Auxiliary Studio assets exact revision and hashes pending."
+    }
+  ]
+}

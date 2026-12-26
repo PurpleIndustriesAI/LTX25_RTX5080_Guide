@@ -1,0 +1,245 @@
+{
+  "schemaVersion": 1,
+  "checkedUtcDate": "2026-12-26",
+  "model": "LTX-2.5 22B class audiovisual DiT",
+  "source_review_only": true,
+  "hardware": {
+    "desktop_rtx5080_nominal_vram_gb": 16,
+    "desktop_rtx5090_nominal_vram_gb": 32,
+    "host_ram_gb": null,
+    "host_disk_free_gb": null
+  },
+  "assets": [
+    {
+      "id": "ud_q2_k_xl",
+      "role": "distilled_dit_gguf",
+      "repository": "unsloth/LTX-2.5-GGUF",
+      "path": "distilled/ltx-2.5-22b-distilled-UD-Q2_K_XL.gguf",
+      "displayed_decimal_gb": 9.5,
+      "source": "ud_q2_k_xl",
+      "revision": "ac3c540c6025903784336e99b2dc179385c4c3b7",
+      "expected_sha256": "d6fdc7e117f1a9780bdbe15c898d63c12a7d747847f54b276b69a6be5ce3c57d",
+      "metadata_status": "pinned_publisher_pointer",
+      "downloaded": false
+    },
+    {
+      "id": "ud_q3_k_xl",
+      "role": "distilled_dit_gguf",
+      "repository": "unsloth/LTX-2.5-GGUF",
+      "path": "distilled/ltx-2.5-22b-distilled-UD-Q3_K_XL.gguf",
+      "displayed_decimal_gb": 12,
+      "source": "ud_q3_k_xl",
+      "revision": "ac3c540c6025903784336e99b2dc179385c4c3b7",
+      "expected_sha256": "252fef358340eba8d8a0427641b56e1d034ad1f4f8c307a507b7b265a0f8ff22",
+      "metadata_status": "pinned_publisher_pointer",
+      "downloaded": false
+    },
+    {
+      "id": "ud_q4_k_xl",
+      "role": "distilled_dit_gguf",
+      "repository": "unsloth/LTX-2.5-GGUF",
+      "path": "distilled/ltx-2.5-22b-distilled-UD-Q4_K_XL.gguf",
+      "displayed_decimal_gb": 14,
+      "source": "ud_q4_k_xl",
+      "revision": "ac3c540c6025903784336e99b2dc179385c4c3b7",
+      "expected_sha256": "55442750eb0013d94fffaa4dadb577c5f4dc07107ec04389d41444f6e517d980",
+      "metadata_status": "pinned_publisher_pointer",
+      "downloaded": false
+    },
+    {
+      "id": "int8_dit",
+      "role": "distilled_dit_comfy_only",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "diffusion_models/ltx-2.5-22b-distilled-transformer-comfy-int8-convrot.safetensors",
+      "displayed_decimal_gb": 21.5,
+      "source": "ltx_diffusion",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "bf16_dit",
+      "role": "distilled_dit_bf16",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "diffusion_models/ltx-2.5-22b-distilled-transformer-bf16.safetensors",
+      "displayed_decimal_gb": 42,
+      "source": "ltx_diffusion",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "nvfp4_dit",
+      "role": "distilled_dit_nvfp4",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "diffusion_models/ltx-2.5-22b-distilled-transformer-nvfp4.safetensors",
+      "displayed_decimal_gb": 18.7,
+      "source": "ltx_diffusion",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "int8_encoder",
+      "role": "conditioning_encoder_comfy_only",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors",
+      "displayed_decimal_gb": 15.4,
+      "source": "ltx_encoder",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "bf16_encoder",
+      "role": "conditioning_encoder_bf16",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "text_encoders/gemma4-12b-with-proj-ltx-2.5-bf16.safetensors",
+      "displayed_decimal_gb": 26.3,
+      "source": "ltx_encoder",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "conv_vae",
+      "role": "video_decoder_conv",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "vae/ltx-2.5-video-vae-conv-bf16.safetensors",
+      "displayed_decimal_gb": 1.45,
+      "source": "ltx_vae",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "diff_vae",
+      "role": "video_decoder_diffusion",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "vae/ltx-2.5-video-vae-bf16.safetensors",
+      "displayed_decimal_gb": 1.47,
+      "source": "ltx_vae",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "audio_vae",
+      "role": "audio_decoder",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "vae/ltx-2.5-audio-vae-bf16.safetensors",
+      "displayed_decimal_gb": 0.365,
+      "source": "ltx_vae",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "upscale",
+      "role": "spatial_upsampler_twostage",
+      "repository": "Lightricks/LTX-2.5",
+      "path": "latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors",
+      "displayed_decimal_gb": 0.996,
+      "source": "ltx_upscale",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    },
+    {
+      "id": "enhancer",
+      "role": "optional_prompt_enhancer",
+      "repository": "Comfy-Org/gemma-4",
+      "path": "text_encoders/gemma4_e2b_it_bf16.safetensors",
+      "displayed_decimal_gb": 10.3,
+      "source": "enhancer",
+      "revision": null,
+      "expected_sha256": null,
+      "metadata_status": "public_listing_only",
+      "downloaded": false
+    }
+  ],
+  "profiles": [
+    {
+      "id": "official_comfy_int8",
+      "status": "documented_component_set_5080_unverified",
+      "assets": [
+        "int8_dit",
+        "int8_encoder",
+        "conv_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 39.711
+    },
+    {
+      "id": "gguf_q2_reference",
+      "status": "publisher_loader_reference_5080_unverified",
+      "assets": [
+        "ud_q2_k_xl",
+        "bf16_encoder",
+        "diff_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 38.631
+    },
+    {
+      "id": "gguf_q3_reference",
+      "status": "publisher_loader_reference_5080_unverified",
+      "assets": [
+        "ud_q3_k_xl",
+        "bf16_encoder",
+        "diff_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 41.131
+    },
+    {
+      "id": "gguf_q4_reference",
+      "status": "publisher_loader_reference_5080_unverified",
+      "assets": [
+        "ud_q4_k_xl",
+        "bf16_encoder",
+        "diff_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 43.131
+    },
+    {
+      "id": "gguf_q2_mixed_experiment",
+      "status": "combination_unverified",
+      "assets": [
+        "ud_q2_k_xl",
+        "int8_encoder",
+        "conv_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 27.711
+    },
+    {
+      "id": "bf16_reference",
+      "status": "documented_reference_5080_unverified",
+      "assets": [
+        "bf16_dit",
+        "bf16_encoder",
+        "diff_vae",
+        "audio_vae",
+        "upscale"
+      ],
+      "displayed_total_gb": 71.131
+    }
+  ],
+  "notes": "Rounded publisher decimal disk sizes, not simultaneous VRAM. No model bytes fetched or locally verified. Official gated files exact revisions and SHA pending owner-authorized metadata review. Unsloth pointer revision is not a software release pin. No runtime benchmark."
+}

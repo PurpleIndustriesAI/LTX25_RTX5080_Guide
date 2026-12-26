@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "not_run",
+  "hardware": {
+    "gpu": null,
+    "vram_total_bytes": null,
+    "vram_available_bytes": null,
+    "ram_available_bytes": null,
+    "commit_headroom_bytes": null,
+    "healthy_disk_free_bytes": null
+  },
+  "environment": {
+    "os": null,
+    "driver": null,
+    "python": null,
+    "torch": null,
+    "cuda_runtime": null,
+    "architectures": null,
+    "backend": null,
+    "package_revision": null,
+    "node_revision": null,
+    "workflow_sha256": null
+  },
+  "asset_receipts": [],
+  "configuration": {
+    "variant": null,
+    "mode": null,
+    "seed": null,
+    "width": null,
+    "height": null,
+    "frames": null,
+    "fps": null,
+    "steps": null,
+    "cfg": null,
+    "offload": null,
+    "prompt_enhance": null
+  },
+  "timings_ms": {
+    "load": null,
+    "encode": null,
+    "denoise": null,
+    "decode": null,
+    "save": null,
+    "total_wall": null
+  },
+  "peak": {
+    "gpu_bytes": null,
+    "ram_bytes": null,
+    "commit_bytes": null
+  },
+  "output": {
+    "sha256": null,
+    "bytes": null,
+    "frames": null,
+    "fps": null,
+    "duration_ms": null,
+    "audio_present": null,
+    "quality_observation": null
+  },
+  "failure": null
+}

@@ -1,0 +1,101 @@
+{
+  "project": "ltx25-rtx5080-readiness",
+  "version": "0.1",
+  "model": "OpenAI assistant with Astra review",
+  "license": "MIT original guide/validator only",
+  "reviewDate": "2026-12-26",
+  "runtimeStatus": "not_run",
+  "tests": "offline metadata: 13 assets, 6 decimal sums, 7 pending software components, 6 negatives",
+  "files": [
+    {
+      "path": "data/ASSET_REVIEW.json",
+      "bytes": 7610,
+      "gitBlob": "9d24c61dba18c9e4474eed0ea164bc7d14d0d1e4",
+      "sha256": "71147fc5151216056457e15c681e1a4890cf4dc653568de3c02391f80513938b"
+    },
+    {
+      "path": "data/SOURCES.json",
+      "bytes": 3121,
+      "gitBlob": "76abe92e7561201bddafdca2ec6722ae8c68b735",
+      "sha256": "64eb4db644ca0cbf4f8e6ff4e8d1d372391f2906859f26ff3bfe8145d6abf53a"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2104,
+      "gitBlob": "e333138d41cd7a8a6b48f7d131857e4071edaeaf",
+      "sha256": "0d3158299ee0ac5776a7723aa583c7b6ae0b91b38dfd4bc3d338b5a37f9edb3f"
+    },
+    {
+      "path": "docs/ASSETS.md",
+      "bytes": 4872,
+      "gitBlob": "ff63851db441b645ee34b524c04cd97a5e0a6313",
+      "sha256": "1b9851bdd5f0bc1c71caec2bb5e9bcd27b4c725e05936264e035d1323b096e1b"
+    },
+    {
+      "path": "docs/SETUP_REVIEW.md",
+      "bytes": 4664,
+      "gitBlob": "b33c4bf123623cf3ba967ccc81c5cc3a22021b0e",
+      "sha256": "74485aee207e70b88021a9b9e7fbfbccc0f9c225d3c86412342db39b313d01e8"
+    },
+    {
+      "path": "docs/BENCHMARK.md",
+      "bytes": 3035,
+      "gitBlob": "723b59fbc6e837c6e2371c0b143c9d9868df41cd",
+      "sha256": "d5b9258b424c7c043ed6e9bf2624d995597afb44d00a9a190bc17bb301f44a46"
+    },
+    {
+      "path": "data/BENCHMARK_TEMPLATE.json",
+      "bytes": 1208,
+      "gitBlob": "493af24c487a7b15df5504adc0a749813bf2362f",
+      "sha256": "537c115a507cc64727e8a3931ed190830bcf2c8ed0edfdc91b7e1ded5bbcbcba"
+    },
+    {
+      "path": "docs/SECURITY_LICENSE.md",
+      "bytes": 2718,
+      "gitBlob": "9ebbbdb294bd27fe2e9b63a4f7c17df61e8b1ee5",
+      "sha256": "8af852abe7b72c3e7ee83ba183239562cf1a9810e6655af1767be0c161de0db2"
+    },
+    {
+      "path": "docs/INDEX.md",
+      "bytes": 954,
+      "gitBlob": "17c220b4b78f251d93aa216a0a02cc2c9c4ba1c6",
+      "sha256": "009d644f843a7ac81db71de4fd8971506f28818dce33b48233d73f7d4d88fc9c"
+    },
+    {
+      "path": "docs/WIKI.md",
+      "bytes": 1315,
+      "gitBlob": "2a4be23f23bb97a1a5a22d0db7795f1cd3ec8dc3",
+      "sha256": "c04ca97525b0a4087ded594bc1225f4db9f5729420e8e8c86281dc62eb245268"
+    },
+    {
+      "path": "docs/MIND_MAP.md",
+      "bytes": 648,
+      "gitBlob": "c5420e1f413d87c842fb8c70f8197e96438a3a2a",
+      "sha256": "4435fff680a8f5a6301def954e0a8a51d8644042602d1d6b66028739046d7540"
+    },
+    {
+      "path": "docs/QWEN4.md",
+      "bytes": 926,
+      "gitBlob": "0b30528f310a5f5ae13c8bbf6d9c7da0c184fcd5",
+      "sha256": "41e6d83d3d86f53aae3010df77c5f347c1407bc12ef089b9e9fc038b9c639086"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1077,
+      "gitBlob": "5dd3867980473f42ac79d465aa091c7ad27bc89c",
+      "sha256": "f5eee63fb76b6585d82d7c3e7e7c5136331316c3256e72cb6bdf587f234d20de"
+    },
+    {
+      "path": "data/SOFTWARE_REVIEW.json",
+      "bytes": 1748,
+      "gitBlob": "867709c82645d122d29133e7b22d51820cbc463c",
+      "sha256": "e9f986b33f0b101b28e0ecd43686761042d69be145c92633c9407c9eeab54bc5"
+    },
+    {
+      "path": "tests/validate_review.py",
+      "bytes": 3859,
+      "gitBlob": "2ce0010fd3ace1df58eb123306e72f9ff71c60af",
+      "sha256": "deb05f86fa9dc02b3280b29312c635e82eaefd005e624fdd8f39147d02ab3fc4"
+    }
+  ]
+}
