@@ -5,12 +5,12 @@ Source review date: 2026-12-26. NVIDIA describes desktop [RTX 5080](https://www.
 ## Table of contents
 
 * [Pinned Unsloth transformer experiment](#pinned-unsloth-transformer-experiment)
-* [Official Lightricks ComfyUI low-memory set](#official-lightricks-comfyui-low-memory-set)
+* [Official Lightricks ComfyUI low memory set](#official-lightricks-comfyui-low-memory-set)
 * [Distinguish GGUF reference from mixed experiment](#distinguish-gguf-reference-from-mixed-experiment)
 
 ## Pinned Unsloth transformer experiment
 
-Metadata from [pinned file directory](https://huggingface.co/unsloth/LTX-2.5-GGUF/tree/ac3c540c6025903784336e99b2dc179385c4c3b7/distilled) and individual publisher pointer pages, not downloaded bytes. Distilled branch, not dev. Publisher describes an 8+3 two-stage recipe with CFG 1; dev uses a 30-step recipe and CFG 3; don't mix. Select **one** candidate.
+Metadata from [pinned file directory](https://huggingface.co/unsloth/LTX-2.5-GGUF/tree/ac3c540c6025903784336e99b2dc179385c4c3b7/distilled) and individual publisher pointer pages, not downloaded bytes. Distilled branch, not dev. Publisher describes an 8+3 two stage recipe with CFG 1; dev uses a 30-step recipe and CFG 3; don't mix. Select **one** candidate.
 
 | Variant | File size GB | 5080 approach |
 |---|---:|---|
@@ -20,9 +20,9 @@ Metadata from [pinned file directory](https://huggingface.co/unsloth/LTX-2.5-GGU
 
 Exact filenames and expected SHA256s are in data/ASSET_REVIEW.json. These are publisher Xet pointer SHA256 fields, not hashes independently computed from downloaded weights. The pinned commit notes that auxiliary files were copied from upstream revision prefix 49b093a39c; do not treat it as a complete verified current upstream pin. GGUF derivatives carry the LTX-2.x license.
 
-## Official Lightricks ComfyUI low-memory set
+## Official Lightricks ComfyUI low memory set
 
-[Public file listings](https://huggingface.co/Lightricks/LTX-2.5/tree/main) expose names and rounded decimal file sizes. Official model is gated; pointer hashes and exact current full revision remain pending authorized owner access. The [official Comfy guide](https://docs.ltx.io/open-source-model/integration-tools/comfy-ui/) states 32 GB+ VRAM and 100 GB+ free disk as its starting prerequisites, and documents a lower-VRAM set. This does not guarantee a 16 GB run.
+[Public file listings](https://huggingface.co/Lightricks/LTX-2.5/tree/main) expose names and rounded decimal file sizes. Official model is gated; pointer hashes and exact current full revision remain pending authorized access. The [official Comfy guide](https://docs.ltx.io/open-source-model/integration-tools/comfy-ui/) states 32 GB+ VRAM and 100 GB+ free disk as its starting prerequisites, and documents a lower-VRAM set. This does not guarantee a 16 GB run.
 
 | File (under models) | Role | GB |
 |---|---|---:|
@@ -30,7 +30,7 @@ Exact filenames and expected SHA256s are in data/ASSET_REVIEW.json. These are pu
 | text_encoders/gemma4-12b-with-proj-ltx-2.5-comfy-int8-convrot.safetensors | Comfy-only projected encoder | 15.4 |
 | vae/ltx-2.5-video-vae-conv-bf16.safetensors | lighter video decoder | 1.45 |
 | vae/ltx-2.5-audio-vae-bf16.safetensors | separate audio decoder | 0.365 |
-| latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors | two-stage spatial upsampler | 0.996 |
+| latent_upscale_models/ltx-2.5-latent-spatial-upscaler-x2-bf16-1.0.safetensors | two stage spatial upsampler | 0.996 |
 
 Rounded total 39.711 GB on disk; excludes cache, duplicate files, outputs, environments and optional 10.3 GB Gemma E2B prompt enhancer from Comfy-Org/gemma-4. The template can turn Prompt Enhance off. The single-stage First Frame/Last Frame template does not need the spatial upsampler; do not remove needed nodes from another workflow. Audio-video templates need both decoders. INT8 Comfy weights do not load through the ordinary LTX Python pipeline. Official NVFP4 distilled 18.7 GB is another Blackwell-capable model card option, but itself exceeds 16 GB and is not selected here.
 

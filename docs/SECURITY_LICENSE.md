@@ -1,6 +1,6 @@
 # License and security review
 
-Original guide and local metadata validator are MIT licensed. No model weights, external workflow, third-party code, sample videos, credentials, or gated artifacts are bundled.
+Original guide and local metadata validator are MIT licensed. No model weights, external workflow, third party code, sample videos, credentials, or gated artifacts are bundled.
 
 * [Lightricks LTX-2 source](https://github.com/Lightricks/LTX-2/blob/main/LICENSE) Apache-2.0 code; LTX-2.5 model and its Unsloth quantized derivatives use [LTX-2.x Community License](https://github.com/Lightricks/LTX-2/blob/main/LICENSE-2_x), not MIT. Publisher describes free commercial/production use below $10M annual entity revenue subject to terms; entities at or above threshold need a paid license for commercial use, with a defined non-commercial-only exception in section 2.2. Derivative transfers to commercial entities have specific prior license/notice requirements; distribution must preserve binding license, attachments and use restrictions under section 3. Review binding terms, Attachment A, distribution obligations and applicable entity revenue before use; no legal eligibility assumed. Gated model owner must review and accept official terms, including account-information disclosure, personally through normal authorized flow; no bypass or token handling in this guide.
 * [Unsloth license](https://github.com/unslothai/unsloth/blob/main/LICENSE): Core Apache-2.0; Studio/Desktop portions AGPL-3.0. GGUF model license is separate.
