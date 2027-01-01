@@ -1,5 +1,12 @@
 # Reviewed setup routes (planning only)
 
+## Table of contents
+
+* [Common environment](#common-environment)
+* [A. Unsloth Studio Video](#a-unsloth-studio-video)
+* [B. Official ComfyUI](#b-official-comfyui)
+* [C. GGUF ComfyUI alternative](#c-gguf-comfyui-alternative)
+
 ## Common environment
 
 Desktop RTX 5080 is SM120. [CUDA 12.8 introduced SM120 compilation support](https://docs.nvidia.com/cuda/archive/12.8.2/cuda-features-archive/index.html). Select the framework wheel with Blackwell-compatible kernels from the [official PyTorch selector](https://pytorch.org/get-started/locally/), not just the CUDA number reported by the driver. [PyTorch 2.12 release notes](https://pytorch.org/blog/pytorch-2-12-release-blog/) recommend CUDA 13.0+ wheels for newer hardware and describe corresponding driver thresholds 580.65.06 Linux / 580.88 Windows for that release. Confirm the actual selected wheel/driver combination; these are not universal requirements for every newer build. Separate Unsloth and Comfy environments. Record exact package version, commit, wheel/container digest and SHA256; no environment here was resolved or installed.

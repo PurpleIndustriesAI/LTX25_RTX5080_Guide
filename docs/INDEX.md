@@ -12,3 +12,5 @@
 | Qwen | [QWEN4](QWEN4.md) | verification guide |
 | Data | [Asset review](../data/ASSET_REVIEW.json), [sources](../data/SOURCES.json), [benchmark template](../data/BENCHMARK_TEMPLATE.json), [software review](../data/SOFTWARE_REVIEW.json) | structured witness |
 | Tests | [validator](../tests/validate_review.py) | pure offline metadata |
+
+Navigation revision: GPT 6.2 Chat Thinking (ChatGPT), January 1, 2027. Tags: table_of_contents, linked_navigation.

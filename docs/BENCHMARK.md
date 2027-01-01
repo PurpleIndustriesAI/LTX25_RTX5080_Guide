@@ -2,6 +2,10 @@
 
 No measurements have been performed. The reported 5090 clip (about five seconds in 28 seconds) and MiniMax H3 comparison are publisher claims, not local 5080 results. Do not compare unlike modality, resolution, sampling method, frame count, conditioning or output quality.
 
+## Table of contents
+
+* [Staged candidate plan](#staged-candidate-plan)
+
 ## Staged candidate plan
 
 | Stage | Scope | Candidate settings |

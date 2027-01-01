@@ -2,6 +2,18 @@
 
 Independent MIT licensed **original guide** and reproducibility worksheet, authored by OpenAI assistant with Astra source review. The target is the desktop GeForce RTX 5080 with 16 GB GDDR7; host RAM and available storage are unverified. No model, software or workflow was installed, downloaded or run.
 
+## Table of contents
+
+* [Recommendation](#recommendation)
+* [Memory and assets](docs/ASSETS.md)
+* [Setup review](docs/SETUP_REVIEW.md)
+* [Benchmark](docs/BENCHMARK.md)
+* [License and security](docs/SECURITY_LICENSE.md)
+* [Topic and tag index](docs/INDEX.md)
+* [Wiki](docs/WIKI.md)
+* [Mind map](docs/MIND_MAP.md)
+* [Qwen guidance](docs/QWEN4.md)
+
 ## Recommendation
 
 Begin with Unsloth's pinned distilled UD-Q2_K_XL GGUF (9.50 GB transformer file) as a **bounded experiment**, in a separate reviewed environment with CPU offload and sufficient measured memory. Advance to Q3 or Q4 only after a successful measured result. The GGUF transformer is not a standalone video model: it needs the matching conditioning encoder, video/audio decoders and two-stage upsampler when that template calls for it. Official ComfyUI INT8 components are a separate documented path; its transformer alone is 21.5 GB, over the nominal 16 GB GPU. Do not conflate on-disk weight size with VRAM.

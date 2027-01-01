@@ -21,27 +21,27 @@
     },
     {
       "path": "README.md",
-      "bytes": 2104,
-      "gitBlob": "e333138d41cd7a8a6b48f7d131857e4071edaeaf",
-      "sha256": "0d3158299ee0ac5776a7723aa583c7b6ae0b91b38dfd4bc3d338b5a37f9edb3f"
+      "bytes": 2450,
+      "gitBlob": "c7505175364a6224fe17df667ce11ba374f2c38b",
+      "sha256": "49baeddd84260559f4926abee0c9380007895cf2a4b067d1d587ec44b9b4ca04"
     },
     {
       "path": "docs/ASSETS.md",
-      "bytes": 4872,
-      "gitBlob": "ff63851db441b645ee34b524c04cd97a5e0a6313",
-      "sha256": "1b9851bdd5f0bc1c71caec2bb5e9bcd27b4c725e05936264e035d1323b096e1b"
+      "bytes": 5173,
+      "gitBlob": "abeea016e3575940b1a66d36891db26bd55bb2d3",
+      "sha256": "33769ff679e379f6b2c947e97dc0c731968805d203d0682f38947b1d1f8ce700"
     },
     {
       "path": "docs/SETUP_REVIEW.md",
-      "bytes": 4664,
-      "gitBlob": "b33c4bf123623cf3ba967ccc81c5cc3a22021b0e",
-      "sha256": "74485aee207e70b88021a9b9e7fbfbccc0f9c225d3c86412342db39b313d01e8"
+      "bytes": 4890,
+      "gitBlob": "0691f344cc194861ffe0c7a8884983f39214f2ca",
+      "sha256": "0b1b2c2c5390d2dd7f3f7af9091c07edb74a19b664e53e73898c38867317ace6"
     },
     {
       "path": "docs/BENCHMARK.md",
-      "bytes": 3035,
-      "gitBlob": "723b59fbc6e837c6e2371c0b143c9d9868df41cd",
-      "sha256": "d5b9258b424c7c043ed6e9bf2624d995597afb44d00a9a190bc17bb301f44a46"
+      "bytes": 3108,
+      "gitBlob": "d7ac49d0cc710eb2d4e80b6108618dded550d20f",
+      "sha256": "2ca5fbb09327b2058bcdcd0ddb6f8c54a9342ffe9247aef3e73f8f68cc2960dd"
     },
     {
       "path": "data/BENCHMARK_TEMPLATE.json",
@@ -57,15 +57,15 @@
     },
     {
       "path": "docs/INDEX.md",
-      "bytes": 954,
-      "gitBlob": "17c220b4b78f251d93aa216a0a02cc2c9c4ba1c6",
-      "sha256": "009d644f843a7ac81db71de4fd8971506f28818dce33b48233d73f7d4d88fc9c"
+      "bytes": 1070,
+      "gitBlob": "70b42ffdbfb8b1215adc0fe18c1c070849027cfa",
+      "sha256": "56b938e28ef8025e49e55bb848d3dd263cdeed2b013f5346a3a7a93b10b367a2"
     },
     {
       "path": "docs/WIKI.md",
-      "bytes": 1315,
-      "gitBlob": "2a4be23f23bb97a1a5a22d0db7795f1cd3ec8dc3",
-      "sha256": "c04ca97525b0a4087ded594bc1225f4db9f5729420e8e8c86281dc62eb245268"
+      "bytes": 1404,
+      "gitBlob": "95747eb052292120529bb63fd7ef0a14cb617850",
+      "sha256": "5b7d96374e77a21e4b3e2c1fd828fd033c9b85d764739d71b1a3e022fcc70061"
     },
     {
       "path": "docs/MIND_MAP.md",
@@ -97,5 +97,18 @@
       "gitBlob": "2ce0010fd3ace1df58eb123306e72f9ff71c60af",
       "sha256": "deb05f86fa9dc02b3280b29312c635e82eaefd005e624fdd8f39147d02ab3fc4"
     }
-  ]
+  ],
+  "editorial_revision": {
+    "model": "GPT 6.2 Chat Thinking (ChatGPT)",
+    "date": "2027-01-01",
+    "scope": "Linked navigation only",
+    "previous_file_hashes": {
+      "README.md": "0d3158299ee0ac5776a7723aa583c7b6ae0b91b38dfd4bc3d338b5a37f9edb3f",
+      "docs/ASSETS.md": "1b9851bdd5f0bc1c71caec2bb5e9bcd27b4c725e05936264e035d1323b096e1b",
+      "docs/SETUP_REVIEW.md": "74485aee207e70b88021a9b9e7fbfbccc0f9c225d3c86412342db39b313d01e8",
+      "docs/BENCHMARK.md": "d5b9258b424c7c043ed6e9bf2624d995597afb44d00a9a190bc17bb301f44a46",
+      "docs/INDEX.md": "009d644f843a7ac81db71de4fd8971506f28818dce33b48233d73f7d4d88fc9c",
+      "docs/WIKI.md": "c04ca97525b0a4087ded594bc1225f4db9f5729420e8e8c86281dc62eb245268"
+    }
+  }
 }

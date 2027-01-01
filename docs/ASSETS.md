@@ -2,6 +2,12 @@
 
 Source review date: 2026-12-26. NVIDIA describes desktop [RTX 5080](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5080/) as 16 GB GDDR7, Blackwell CC 12.0 and 10,752 CUDA cores; desktop [RTX 5090](https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/rtx-5090/) is 32 GB. Actual available GPU memory may be lower. No local RAM or disk claim. The LTX-2.5 22B class audiovisual diffusion transformer is different from an LLM. A transformer can be quantized but the projected Gemma encoder, separate decoders and activations remain.
 
+## Table of contents
+
+* [Pinned Unsloth transformer experiment](#pinned-unsloth-transformer-experiment)
+* [Official Lightricks ComfyUI low-memory set](#official-lightricks-comfyui-low-memory-set)
+* [Distinguish GGUF reference from mixed experiment](#distinguish-gguf-reference-from-mixed-experiment)
+
 ## Pinned Unsloth transformer experiment
 
 Metadata from [pinned file directory](https://huggingface.co/unsloth/LTX-2.5-GGUF/tree/ac3c540c6025903784336e99b2dc179385c4c3b7/distilled) and individual publisher pointer pages, not downloaded bytes. Distilled branch, not dev. Publisher describes an 8+3 two-stage recipe with CFG 1; dev uses a 30-step recipe and CFG 3; don't mix. Select **one** candidate.

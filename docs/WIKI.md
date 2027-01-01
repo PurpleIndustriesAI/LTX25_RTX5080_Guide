@@ -1,5 +1,11 @@
 # LTX 2.5 on a small Blackwell card
 
+## Table of contents
+
+* [Concept](#concept)
+* [Routes](#routes)
+* [Evidence](#evidence)
+
 ## Concept
 22B class audiovisual diffusion transformer, projected Gemma4 conditioning encoder, separate video and audio VAEs, optional spatial upsampling and enhancement. Distilled and dev schedules differ. A file size is disk storage; GPU peak depends on loaded tensors, dequantization, activations, latency/attention, decode stage and offload. Host capacity not established.
 
