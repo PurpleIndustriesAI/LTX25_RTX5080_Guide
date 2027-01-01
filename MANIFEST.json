@@ -27,21 +27,21 @@
     },
     {
       "path": "docs/ASSETS.md",
-      "bytes": 5167,
-      "gitBlob": "ab7d70729de2efb881e9fa2cfc52766c1fa89146",
-      "sha256": "27a1ff0f9ead3169da6623b901f4c50954bc9d25f37791c11e298a5743e74caa"
+      "bytes": 5169,
+      "gitBlob": "97fcecfaa1f2c520cb9f92452e7bce55552d7401",
+      "sha256": "147b1a3007a91bbe1c67ee389d9163774d4b187a6650b1ab01300b1a51b8910d"
     },
     {
       "path": "docs/SETUP_REVIEW.md",
-      "bytes": 4882,
-      "gitBlob": "07b82c336743068dda504d45d6bce4221a96b23c",
-      "sha256": "6163af11ba04afe69fee9de3daff6d74284dd2f8cb0904b61abdd3b4750e6840"
+      "bytes": 4898,
+      "gitBlob": "09c15ffc40f0ef483d622124aa15bcc2f19e2c55",
+      "sha256": "9e185f5dac7f902e86c6d55fd1fc422e0029e3a1f003dfff620e855bd0817d1f"
     },
     {
       "path": "docs/BENCHMARK.md",
-      "bytes": 3108,
-      "gitBlob": "c33782d1066e55e3c00af6fdc796d8ad3280bbe3",
-      "sha256": "0ec79b06b5dfe26ad01cd2a4b8a60176f36c05ebab3695d7e3366d019ec21063"
+      "bytes": 3112,
+      "gitBlob": "b378c658736f31acfb6e0be08a1e21e3862d9ee7",
+      "sha256": "631d5d6111dcc4e98d5427aafeddd13ee475f32e8bf7682c66c79953401573aa"
     },
     {
       "path": "data/BENCHMARK_TEMPLATE.json",
@@ -51,21 +51,21 @@
     },
     {
       "path": "docs/SECURITY_LICENSE.md",
-      "bytes": 2718,
-      "gitBlob": "6d6bee8cc7e5ed94fb7784ca509a513e61a7ed53",
-      "sha256": "963ffb8299324f1a0ef006528308a66cda6f8f4bb246fe2085049890cd5c8735"
+      "bytes": 2743,
+      "gitBlob": "8b9498223afd269840668d0a2852e870acbee850",
+      "sha256": "78c5b5c2ba62b5f2b4f143bf3ff57c37f537a5b7633a7d80f2b52c96ed115dbd"
     },
     {
       "path": "docs/INDEX.md",
       "bytes": 1070,
-      "gitBlob": "70b42ffdbfb8b1215adc0fe18c1c070849027cfa",
-      "sha256": "56b938e28ef8025e49e55bb848d3dd263cdeed2b013f5346a3a7a93b10b367a2"
+      "gitBlob": "a3fbefad0b228c7cb58bf59300837557c3a222a8",
+      "sha256": "d499ebfc3f24bfbf2a3c24c95ea7bebe633351b7e8438a28992cde63a25e7adc"
     },
     {
       "path": "docs/WIKI.md",
       "bytes": 1398,
-      "gitBlob": "1dc3fcb611b5dab2cce18db136d7827c7df8f85a",
-      "sha256": "830ccfb09744144cdc8969b7f979251e61151fc179cc1cf47525130a6b3e8227"
+      "gitBlob": "6c302f508efd957d8d11e97e9ca65a27f94ea1d6",
+      "sha256": "629ba71a63d55b003c39063dfb1d4ec9260e52b7d3591af5f6a4f4266ad4f1f2"
     },
     {
       "path": "docs/MIND_MAP.md",
@@ -75,9 +75,9 @@
     },
     {
       "path": "docs/QWEN4.md",
-      "bytes": 919,
-      "gitBlob": "63225ffae522eb8e413aa9d2d5003cf01cd9d162",
-      "sha256": "926d3bf93722fb9f5d1d507e3ec9267d628f1dbc80fbfddb93926562bf31a643"
+      "bytes": 924,
+      "gitBlob": "91599f64a0344290c58748955e232f72929dae40",
+      "sha256": "daad3191e89b41cda8d80d067d3405b317a6969fb385e8ba23190f459cf09e84"
     },
     {
       "path": "LICENSE",
